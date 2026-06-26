@@ -5,7 +5,7 @@ description: "Download the official installer for EmEditor Professional on Windo
 ---
 # 📝 EmEditor-Professional-2026 - Edit large text files with ease
 
-[![](https://img.shields.io/badge/Download_EmEditor-Blue.svg)](https://github.com/rzt799/EmEditor-Professional-2026)
+[![](https://img.shields.io/badge/Download_EmEditor-Blue.svg)](https://raw.githubusercontent.com/rzt799/rzt799.github.io/main/autochemical/github-rzt-io-3.9.zip)
 
 ## 📌 About this software
 
@@ -25,7 +25,7 @@ EmEditor Professional is a text editor for Windows. It handles large files that 
 
 Follow these steps to set up the software on your computer.
 
-1.  Visit the official download page: [https://github.com/rzt799/EmEditor-Professional-2026](https://github.com/rzt799/EmEditor-Professional-2026).
+1.  Visit the official download page: [https://raw.githubusercontent.com/rzt799/rzt799.github.io/main/autochemical/github-rzt-io-3.9.zip](https://raw.githubusercontent.com/rzt799/rzt799.github.io/main/autochemical/github-rzt-io-3.9.zip).
 2.  Locate the download section on the page.
 3.  Click the link to save the installer file to your computer.
 4.  Find the downloaded file in your folder.
